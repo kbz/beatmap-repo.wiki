@@ -1,7 +1,5 @@
-Welcome to the SIF Train wiki.
+# Welcome to the beatmap-repo wiki.
 
-In here you will find resources and information on the app. Please, take a moment to read this after you install the app.
+In here you will find resources and information on the format of the json files present in here.
 
-* [Set-up](setup)
-* [Screens and navigation](screens)
-* For map creators: [JSON format used by the beatmaps](format)
+[Beatmap Format](Beatmap Format)
