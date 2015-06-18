@@ -149,3 +149,5 @@ Note Type | Effect Mask | Mask value in decimal | Effect Value
       "effect_value": 2,
       "position": 4
     }
+
+For more examples, please check the files under [datafiles](https://github.com/kbz/beatmap-repo/tree/master/datafiles)
