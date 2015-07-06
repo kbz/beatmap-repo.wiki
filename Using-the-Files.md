@@ -1,6 +1,6 @@
 # Instructions
 
-1. Start up the app, go into the settings screen and write down the 'Path to beatmaps'
+1. Start up the app, go into [Settings / Other](http://i2.minus.com/ibPZvG2Nnri8K.png) and write down the 'Path to beatmaps'
 2. Close the app.
 3. [Download](https://github.com/kbz/beatmap-repo/archive/master.zip) the beatmaps
 4. Unzip the files on your PC or Android device.
