@@ -4,6 +4,6 @@
 2. Close the app.
 3. [Download](https://github.com/kbz/beatmap-repo/archive/master.zip) the beatmaps
 4. Unzip the files on your PC or Android device.
-5. Place the files found in the _datafiles_ folder inside the _\<path to beatmaps\>/datafiles_ folder of the app.
+5. Place the .rs files found in the _datafiles_ folder from the unzipped pack into the _\<path to beatmaps\>/datafiles_ folder of the app.
 
  Regarding the location of the application folders, please refer to [the wiki](https://github.com/kbz/SIFTrain/wiki/Screens%20and%20Navigation)
